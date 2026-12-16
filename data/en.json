@@ -28,6 +28,10 @@
     "resources": {
       "title": "Resources | Elías Mattfeld Campos",
       "description": "Free financial-literacy, employability, and entrepreneurship resources for the community."
+    },
+    "canvas": {
+      "title": "Business Model Canvas | Elías Mattfeld Campos",
+      "description": "A block-by-block guide to filling out your business's Business Model Canvas, with questions and examples."
     }
   },
   "nav": {
@@ -310,7 +314,25 @@
     "budgetToolLinkLabel": "Make a copy of the budget planner",
     "surveyTitle": "Business Advising Diagnosis Survey",
     "surveyText": "A short survey to help me understand your business's current situation before a 1-on-1 advising session.",
-    "surveyOpenLabel": "Open the survey in a new tab"
+    "surveyOpenLabel": "Open the survey in a new tab",
+    "canvasToolTitle": "Business Model Canvas Guide",
+    "canvasToolText": "A digital guide to filling out your business's Business Model Canvas: all 9 blocks, in order, with guiding questions, examples, and links to free Spanish-language templates.",
+    "canvasToolLinkLabel": "View the canvas guide",
+    "canvasToolStatus": "New"
+  },
+  "canvas": {
+    "back": "← Back to Resources",
+    "heading": "Business Plan: Business Model Canvas",
+    "intro": "The Business Model Canvas sums up your business on a single page in 9 blocks. Use it as a guide: read each block's questions and write your own answers. The examples give you ideas, but your canvas should reflect your business.",
+    "howTitle": "How to fill it out",
+    "how1": "Follow the numbers: start with your customers (1) and finish with your costs (9).",
+    "how2": "Write short phrases or keywords. If you do it on paper, use sticky notes so you can change ideas easily.",
+    "how3": "The right side is about your customers and income; the left side is about what you need to operate and what it costs.",
+    "how4": "Review and update it whenever your business changes.",
+    "print": "Print this guide",
+    "legend": "Colored tags are example answers.",
+    "linksTitle": "More resources in Spanish",
+    "linksIntro": "Guides, free templates, and a course to keep working on your canvas on your own."
   },
   "common": {
     "loading": "Loading..."

@@ -1,0 +1,171 @@
+{
+  "blocks": [
+    {
+      "n": 8,
+      "area": "kp",
+      "title": { "es": "Socios Clave", "en": "Key Partners" },
+      "questions": [
+        { "es": "¿Quiénes son tus socios clave?", "en": "Who are your key partners?" },
+        { "es": "¿Qué colaboradores son esenciales para tener éxito?", "en": "Which collaborators are essential to succeed?" }
+      ],
+      "examples": [
+        { "es": "Proveedores de materias primas / empaque", "en": "Raw material / packaging suppliers" },
+        { "es": "Aliados para vender", "en": "Sales allies" },
+        { "es": "Transportadores", "en": "Transporters" }
+      ]
+    },
+    {
+      "n": 7,
+      "area": "ka",
+      "title": { "es": "Actividades Clave", "en": "Key Activities" },
+      "questions": [
+        { "es": "¿Qué actividades debemos realizar para que nuestro negocio funcione?", "en": "What activities must we carry out for our business to work?" }
+      ],
+      "examples": [
+        { "es": "Comprar materiales", "en": "Buy materials" },
+        { "es": "Producir", "en": "Produce" },
+        { "es": "Promocionar", "en": "Promote" },
+        { "es": "Vender", "en": "Sell" }
+      ]
+    },
+    {
+      "n": 6,
+      "area": "kr",
+      "title": { "es": "Recursos Clave", "en": "Key Resources" },
+      "questions": [
+        { "es": "¿Qué recursos necesitamos para llevar a cabo nuestro negocio?", "en": "What resources do we need to run our business?" }
+      ],
+      "examples": [
+        { "es": "Dinero / capital", "en": "Money / capital" },
+        { "es": "Materias primas", "en": "Raw materials" },
+        { "es": "Herramientas", "en": "Tools" },
+        { "es": "Tiempo y espacio", "en": "Time and space" }
+      ]
+    },
+    {
+      "n": 2,
+      "area": "vp",
+      "title": { "es": "Propuesta de Valor", "en": "Value Proposition" },
+      "questions": [
+        { "es": "¿Qué problema de nuestros clientes ayudamos a solucionar?", "en": "What customer problem do we help solve?" },
+        { "es": "¿Cómo satisfacemos sus necesidades?", "en": "How do we meet their needs?" },
+        { "es": "¿Por qué nos eligen frente a otros competidores?", "en": "Why do they choose us over competitors?" }
+      ],
+      "examples": [
+        { "es": "Único", "en": "Unique" },
+        { "es": "Práctico", "en": "Practical" },
+        { "es": "Económico", "en": "Affordable" },
+        { "es": "Buena calidad", "en": "Good quality" }
+      ]
+    },
+    {
+      "n": 4,
+      "area": "cr",
+      "title": { "es": "Relaciones con Clientes", "en": "Customer Relationships" },
+      "questions": [
+        { "es": "¿Cómo nos comunicamos con nuestros clientes?", "en": "How do we communicate with our customers?" }
+      ],
+      "examples": [
+        { "es": "WhatsApp", "en": "WhatsApp" },
+        { "es": "Redes sociales", "en": "Social media" },
+        { "es": "Promociones", "en": "Promotions" },
+        { "es": "Trato directo", "en": "In person" }
+      ]
+    },
+    {
+      "n": 3,
+      "area": "ch",
+      "title": { "es": "Canales", "en": "Channels" },
+      "questions": [
+        { "es": "¿Cómo llega el producto a nuestros clientes?", "en": "How does the product reach our customers?" }
+      ],
+      "examples": [
+        { "es": "Venta directa", "en": "Direct sales" },
+        { "es": "Redes sociales", "en": "Social media" },
+        { "es": "Tiendas", "en": "Stores" },
+        { "es": "Ferias / eventos", "en": "Fairs / events" },
+        { "es": "Domicilio", "en": "Home delivery" }
+      ]
+    },
+    {
+      "n": 1,
+      "area": "cs",
+      "title": { "es": "Segmentos de Mercado", "en": "Customer Segments" },
+      "questions": [
+        { "es": "¿Quiénes son nuestros clientes?", "en": "Who are our customers?" },
+        { "es": "¿Cuáles son sus necesidades?", "en": "What are their needs?" },
+        { "es": "¿Qué segmentos hay?", "en": "What segments are there?" }
+      ],
+      "examples": [
+        { "es": "Demográfico", "en": "Demographic" },
+        { "es": "Geográfico", "en": "Geographic" },
+        { "es": "Psicográfico", "en": "Psychographic" },
+        { "es": "Conductual", "en": "Behavioral" }
+      ]
+    },
+    {
+      "n": 9,
+      "area": "co",
+      "title": { "es": "Estructura de Costos", "en": "Cost Structure" },
+      "questions": [
+        { "es": "¿Cuáles son los costos de nuestro modelo de negocio?", "en": "What are the costs of our business model?" },
+        { "es": "¿A cuánto ascienden?", "en": "How much do they add up to?" }
+      ],
+      "examples": [
+        { "es": "Materias primas", "en": "Raw materials" },
+        { "es": "Empaques", "en": "Packaging" },
+        { "es": "Servicios", "en": "Utilities" },
+        { "es": "Transporte", "en": "Transport" },
+        { "es": "Publicidad", "en": "Advertising" },
+        { "es": "Operaciones", "en": "Operations" }
+      ]
+    },
+    {
+      "n": 5,
+      "area": "rs",
+      "title": { "es": "Fuentes de Ingreso", "en": "Revenue Streams" },
+      "questions": [
+        { "es": "¿De dónde vienen nuestros ingresos?", "en": "Where does our income come from?" },
+        { "es": "¿Qué precios tienen nuestros productos?", "en": "What do our products cost?" }
+      ],
+      "examples": [
+        { "es": "Venta por unidad", "en": "Per-unit sales" },
+        { "es": "Pedidos grandes", "en": "Bulk orders" },
+        { "es": "Venta a tiendas / negocios", "en": "Sales to stores / businesses" },
+        { "es": "Combos", "en": "Bundles" }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "label": { "es": "Guía del Modelo Canvas con ejemplos (HubSpot)", "en": "Business Model Canvas guide with examples (HubSpot, Spanish)" },
+      "url": "https://blog.hubspot.es/sales/modelo-canvas",
+      "note": { "es": "Explica cada uno de los 9 bloques con ejemplos de empresas reales.", "en": "Explains each of the 9 blocks with real company examples." }
+    },
+    {
+      "label": { "es": "Qué es el Modelo Canvas y cómo hacerlo (Tiendanube)", "en": "What the canvas is and how to make one (Tiendanube, Spanish)" },
+      "url": "https://www.tiendanube.com/blog/modelo-canvas/",
+      "note": { "es": "Artículo sencillo pensado para pequeños negocios y ventas en línea.", "en": "Simple article written for small businesses and online sellers." }
+    },
+    {
+      "label": { "es": "Plantilla Canvas en PDF para descargar (Tiendanube)", "en": "Downloadable PDF canvas template (Tiendanube, Spanish)" },
+      "url": "https://www.tiendanube.com/recursos/planillas/modelo-canvas-plantilla",
+      "note": { "es": "Plantilla gratuita con preguntas guía en cada bloque. Se puede imprimir y llenar a mano.", "en": "Free template with guiding questions in each block. Print it and fill it in by hand." }
+    },
+    {
+      "label": { "es": "Plantilla Canvas en Google Sheets (Jibble)", "en": "Google Sheets canvas template (Jibble, Spanish)" },
+      "url": "https://www.jibble.io/es/recursos/plantilla-modelo-negocio-canvas",
+      "note": { "es": "Plantilla gratuita para llenar en línea desde el celular o la computadora.", "en": "Free template to fill in online from a phone or computer." }
+    },
+    {
+      "label": { "es": "Modelo Canvas en Canva", "en": "Business Model Canvas on Canva (Spanish)" },
+      "url": "https://www.canva.com/es_co/tablero-virtual/modelo-de-negocio-canvas/",
+      "note": { "es": "Plantillas visuales y editables. La versión gratuita es suficiente para hacer tu Canvas.", "en": "Visual, editable templates. The free version is enough to build your canvas." }
+    },
+    {
+      "label": { "es": "Curso: Fundamentos del Modelo de Negocio Canvas (Coursera)", "en": "Course: Business Model Canvas Fundamentals (Coursera, Spanish)" },
+      "url": "https://www.coursera.org/learn/fundamentos-modelo-negocio-canvas",
+      "note": { "es": "Curso en video en español. Puedes verlo gratis eligiendo la opción de \"auditar\".", "en": "Video course in Spanish. You can usually watch it free by choosing the \"audit\" option." }
+    }
+  ]
+}

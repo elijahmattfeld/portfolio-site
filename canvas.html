@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-i18n="meta.canvas.title">Modelo Canvas | Elías Mattfeld Campos</title>
+<meta name="description" data-i18n-attr="content:meta.canvas.description" content="Guía para llenar el Modelo Canvas de tu negocio, bloque por bloque, con preguntas y ejemplos." />
+<meta property="og:title" data-i18n-attr="content:meta.canvas.title" content="Modelo Canvas | Elías Mattfeld Campos" />
+<meta property="og:description" data-i18n-attr="content:meta.canvas.description" content="Guía para llenar el Modelo Canvas de tu negocio, bloque por bloque, con preguntas y ejemplos." />
+<meta property="og:type" content="website" />
+<link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body id="top">
+<a class="skip-link" href="#main-content">Saltar al contenido principal / Skip to main content</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="site-title">Elías Mattfeld Campos</a>
+    <div class="nav-controls">
+      <button class="lang-toggle" type="button">EN</button>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú / Open menu">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="main-nav" id="main-nav" aria-label="Principal">
+    <div class="container">
+      <ul>
+        <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+        <li><a href="about.html" data-i18n="nav.about">Sobre Mí</a></li>
+        <li><a href="peace-corps.html" data-i18n="nav.peaceCorps">Qué es el Cuerpo de Paz</a></li>
+        <li><a href="ced-role.html" data-i18n="nav.cedRole">Mi Rol de CED</a></li>
+        <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+        <li><a href="resources.html" data-i18n="nav.resources">Recursos</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main-content">
+  <section>
+    <div class="container">
+      <p class="no-print"><a href="resources.html" data-i18n="canvas.back">← Volver a Recursos</a></p>
+      <h1 data-i18n="canvas.heading">Plan de Negocio: Modelo Canvas</h1>
+      <p data-i18n="canvas.intro">El Modelo Canvas resume tu negocio en una sola página con 9 bloques. Úsalo como guía: lee las preguntas de cada bloque y escribe tus propias respuestas. Los ejemplos te dan ideas, pero tu Canvas debe reflejar tu negocio.</p>
+      <div class="canvas-tips">
+        <h2 data-i18n="canvas.howTitle">Cómo llenarlo</h2>
+        <ol>
+          <li data-i18n="canvas.how1">Sigue los números: empieza por tus clientes (1) y termina con tus costos (9).</li>
+          <li data-i18n="canvas.how2">Escribe frases cortas o palabras clave. Usa notas adhesivas si lo haces en papel, así puedes cambiar ideas fácilmente.</li>
+          <li data-i18n="canvas.how3">El lado derecho trata de tus clientes y tus ingresos; el lado izquierdo, de lo que necesitas para operar y lo que cuesta.</li>
+          <li data-i18n="canvas.how4">Revísalo y actualízalo cada vez que tu negocio cambie.</li>
+        </ol>
+        <button type="button" class="btn btn-secondary no-print" onclick="window.print()" data-i18n="canvas.print">Imprimir esta guía</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-alt">
+    <div class="container">
+      <p class="canvas-legend text-muted"><span class="canvas-legend-swatch" aria-hidden="true"></span> <span data-i18n="canvas.legend">Las etiquetas de color son ejemplos de respuestas.</span></p>
+      <div id="bmc" class="bmc" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="no-print">
+    <div class="container">
+      <h2 data-i18n="canvas.linksTitle">Más recursos en español</h2>
+      <p data-i18n="canvas.linksIntro">Guías, plantillas gratuitas y un curso para seguir trabajando tu Canvas por tu cuenta.</p>
+      <ul id="canvas-links" class="resource-links"></ul>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p class="footer-tagline" data-i18n="footer.tagline">El verdadero desarrollo ocurre cuando las comunidades cuentan con las herramientas necesarias para construir su propio futuro.</p>
+    <ul class="footer-links">
+      <li><a href="peace-corps.html" data-i18n="nav.peaceCorps">Qué es el Cuerpo de Paz</a></li>
+      <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
+      <li><a href="resources.html" data-i18n="nav.resources">Recursos</a></li>
+    </ul>
+    <p data-i18n="footer.rights">Portafolio personal de Elías Mattfeld Campos.</p>
+    <a class="back-to-top" href="#top" data-i18n="footer.backToTop">Volver arriba</a>
+  </div>
+</footer>
+
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/main.js"></script>
+<script>
+  function localize(field, lang) {
+    if (field && typeof field === "object") return field[lang] || field.es || field.en || "";
+    return field || "";
+  }
+  function escapeHtml(str) {
+    const div = document.createElement("div");
+    div.textContent = str || "";
+    return div.innerHTML;
+  }
+
+  let canvasData = null;
+  async function loadCanvas() {
+    if (canvasData) return canvasData;
+    const res = await fetch("data/canvas.json", { cache: "no-cache" });
+    canvasData = await res.json();
+    return canvasData;
+  }
+
+  async function renderCanvas() {
+    const lang = window.i18n.getLang();
+    const data = await loadCanvas();
+
+    document.getElementById("bmc").innerHTML = data.blocks
+      .map((b) => `
+        <article class="bmc-block bmc-${b.area}" style="order:${b.n}">
+          <header class="bmc-head">
+            <h2>${escapeHtml(localize(b.title, lang))}</h2>
+            <span class="bmc-num" aria-label="#${b.n}">${b.n}</span>
+          </header>
+          <ul class="bmc-questions">
+            ${b.questions.map((q) => `<li>${escapeHtml(localize(q, lang))}</li>`).join("")}
+          </ul>
+          <ul class="bmc-examples">
+            ${b.examples.map((ex) => `<li>${escapeHtml(localize(ex, lang))}</li>`).join("")}
+          </ul>
+        </article>
+      `)
+      .join("");
+
+    document.getElementById("canvas-links").innerHTML = data.links
+      .map((l) => `
+        <li>
+          <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(localize(l.label, lang))}</a>
+          <p class="text-muted" style="font-size: 0.85rem; margin: 0;">${escapeHtml(localize(l.note, lang))}</p>
+        </li>
+      `)
+      .join("");
+  }
+
+  document.addEventListener("i18n:rendered", renderCanvas);
+</script>
+</body>
+</html>

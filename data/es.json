@@ -28,6 +28,10 @@
     "resources": {
       "title": "Recursos | Elías Mattfeld Campos",
       "description": "Recursos gratuitos de educación financiera, empleabilidad y emprendimiento para la comunidad."
+    },
+    "canvas": {
+      "title": "Modelo Canvas | Elías Mattfeld Campos",
+      "description": "Guía para llenar el Modelo Canvas de tu negocio, bloque por bloque, con preguntas y ejemplos."
     }
   },
   "nav": {
@@ -229,7 +233,25 @@
     "budgetToolLinkLabel": "Hacer una copia del presupuesto",
     "surveyTitle": "Encuesta de Diagnóstico Empresarial",
     "surveyText": "Una breve encuesta para ayudarme a entender la situación actual de tu negocio antes de una asesoría 1 a 1.",
-    "surveyOpenLabel": "Abrir la encuesta en una pestaña nueva"
+    "surveyOpenLabel": "Abrir la encuesta en una pestaña nueva",
+    "canvasToolTitle": "Guía del Modelo Canvas",
+    "canvasToolText": "Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y enlaces a plantillas gratuitas en español.",
+    "canvasToolLinkLabel": "Ver la guía del Modelo Canvas",
+    "canvasToolStatus": "Nuevo"
+  },
+  "canvas": {
+    "back": "← Volver a Recursos",
+    "heading": "Plan de Negocio: Modelo Canvas",
+    "intro": "El Modelo Canvas resume tu negocio en una sola página con 9 bloques. Úsalo como guía: lee las preguntas de cada bloque y escribe tus propias respuestas. Los ejemplos te dan ideas, pero tu Canvas debe reflejar tu negocio.",
+    "howTitle": "Cómo llenarlo",
+    "how1": "Sigue los números: empieza por tus clientes (1) y termina con tus costos (9).",
+    "how2": "Escribe frases cortas o palabras clave. Usa notas adhesivas si lo haces en papel, así puedes cambiar ideas fácilmente.",
+    "how3": "El lado derecho trata de tus clientes y tus ingresos; el lado izquierdo, de lo que necesitas para operar y lo que cuesta.",
+    "how4": "Revísalo y actualízalo cada vez que tu negocio cambie.",
+    "print": "Imprimir esta guía",
+    "legend": "Las etiquetas de color son ejemplos de respuestas.",
+    "linksTitle": "Más recursos en español",
+    "linksIntro": "Guías, plantillas gratuitas y un curso para seguir trabajando tu Canvas por tu cuenta."
   },
   "common": {
     "loading": "Cargando..."
