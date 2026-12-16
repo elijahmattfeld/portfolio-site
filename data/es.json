@@ -235,7 +235,7 @@
     "surveyText": "Una breve encuesta para ayudarme a entender la situación actual de tu negocio antes de una asesoría 1 a 1.",
     "surveyOpenLabel": "Abrir la encuesta en una pestaña nueva",
     "canvasToolTitle": "Guía del Modelo Canvas",
-    "canvasToolText": "Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y enlaces a plantillas gratuitas en español.",
+    "canvasToolText": "Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y una plantilla gratuita en blanco.",
     "canvasToolLinkLabel": "Ver la guía del Modelo Canvas",
     "canvasToolStatus": "Nuevo"
   },
@@ -250,8 +250,8 @@
     "how4": "Revísalo y actualízalo cada vez que tu negocio cambie.",
     "print": "Imprimir esta guía",
     "legend": "Las etiquetas de color son ejemplos de respuestas.",
-    "linksTitle": "Más recursos en español",
-    "linksIntro": "Guías, plantillas gratuitas y un curso para seguir trabajando tu Canvas por tu cuenta."
+    "linksTitle": "Sigue trabajando tu Canvas",
+    "linksIntro": "Una guía con ejemplos y una plantilla en blanco para hacer tu propio Canvas."
   },
   "common": {
     "loading": "Cargando..."

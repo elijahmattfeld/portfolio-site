@@ -140,32 +140,12 @@
     {
       "label": { "es": "Guía del Modelo Canvas con ejemplos (HubSpot)", "en": "Business Model Canvas guide with examples (HubSpot, Spanish)" },
       "url": "https://blog.hubspot.es/sales/modelo-canvas",
-      "note": { "es": "Explica cada uno de los 9 bloques con ejemplos de empresas reales.", "en": "Explains each of the 9 blocks with real company examples." }
+      "note": { "es": "Explica cada uno de los 9 bloques con un ejemplo de una empresa real.", "en": "Explains each of the 9 blocks with a real company example." }
     },
     {
-      "label": { "es": "Qué es el Modelo Canvas y cómo hacerlo (Tiendanube)", "en": "What the canvas is and how to make one (Tiendanube, Spanish)" },
-      "url": "https://www.tiendanube.com/blog/modelo-canvas/",
-      "note": { "es": "Artículo sencillo pensado para pequeños negocios y ventas en línea.", "en": "Simple article written for small businesses and online sellers." }
-    },
-    {
-      "label": { "es": "Plantilla Canvas en PDF para descargar (Tiendanube)", "en": "Downloadable PDF canvas template (Tiendanube, Spanish)" },
-      "url": "https://www.tiendanube.com/recursos/planillas/modelo-canvas-plantilla",
-      "note": { "es": "Plantilla gratuita con preguntas guía en cada bloque. Se puede imprimir y llenar a mano.", "en": "Free template with guiding questions in each block. Print it and fill it in by hand." }
-    },
-    {
-      "label": { "es": "Plantilla Canvas en Google Sheets (Jibble)", "en": "Google Sheets canvas template (Jibble, Spanish)" },
-      "url": "https://www.jibble.io/es/recursos/plantilla-modelo-negocio-canvas",
-      "note": { "es": "Plantilla gratuita para llenar en línea desde el celular o la computadora.", "en": "Free template to fill in online from a phone or computer." }
-    },
-    {
-      "label": { "es": "Modelo Canvas en Canva", "en": "Business Model Canvas on Canva (Spanish)" },
-      "url": "https://www.canva.com/es_co/tablero-virtual/modelo-de-negocio-canvas/",
-      "note": { "es": "Plantillas visuales y editables. La versión gratuita es suficiente para hacer tu Canvas.", "en": "Visual, editable templates. The free version is enough to build your canvas." }
-    },
-    {
-      "label": { "es": "Curso: Fundamentos del Modelo de Negocio Canvas (Coursera)", "en": "Course: Business Model Canvas Fundamentals (Coursera, Spanish)" },
-      "url": "https://www.coursera.org/learn/fundamentos-modelo-negocio-canvas",
-      "note": { "es": "Curso en video en español. Puedes verlo gratis eligiendo la opción de \"auditar\".", "en": "Video course in Spanish. You can usually watch it free by choosing the \"audit\" option." }
+      "label": { "es": "Hacer una copia del Canvas en blanco (Google Sheets)", "en": "Make a copy of a blank canvas (Google Sheets, Spanish)" },
+      "url": "https://docs.google.com/spreadsheets/d/1p9b-KjoEkc9n9f-gFRi2oiDi1wUp31fMRyEkDkCBym0/copy",
+      "note": { "es": "Al hacer clic se crea tu propia copia para llenar desde el celular o la computadora. Plantilla gratuita de Jibble.", "en": "Clicking creates your own copy to fill in from a phone or computer. Free template from Jibble." }
     }
   ]
 }

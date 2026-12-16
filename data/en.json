@@ -316,7 +316,7 @@
     "surveyText": "A short survey to help me understand your business's current situation before a 1-on-1 advising session.",
     "surveyOpenLabel": "Open the survey in a new tab",
     "canvasToolTitle": "Business Model Canvas Guide",
-    "canvasToolText": "A digital guide to filling out your business's Business Model Canvas: all 9 blocks, in order, with guiding questions, examples, and links to free Spanish-language templates.",
+    "canvasToolText": "A digital guide to filling out your business's Business Model Canvas: all 9 blocks, in order, with guiding questions, examples, and a free blank template.",
     "canvasToolLinkLabel": "View the canvas guide",
     "canvasToolStatus": "New"
   },
@@ -331,8 +331,8 @@
     "how4": "Review and update it whenever your business changes.",
     "print": "Print this guide",
     "legend": "Colored tags are example answers.",
-    "linksTitle": "More resources in Spanish",
-    "linksIntro": "Guides, free templates, and a course to keep working on your canvas on your own."
+    "linksTitle": "Keep working on your canvas",
+    "linksIntro": "A guide with examples and a blank template to build your own canvas."
   },
   "common": {
     "loading": "Loading..."
