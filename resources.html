@@ -42,30 +42,36 @@
     <div class="container">
       <h1 data-i18n="resources.heading">Recursos</h1>
       <p data-i18n="resources.intro">Esta página reúne herramientas y enlaces gratuitos sobre educación financiera, empleabilidad y emprendimiento, pensados para ser útiles a la comunidad, no solo para hablar de mi trabajo.</p>
+      <nav class="audience-jump" aria-label="Secciones / Sections">
+        <a class="btn btn-secondary" href="#estudiantes" data-i18n="resources.studentsTitle">Para Estudiantes</a>
+        <a class="btn btn-secondary" href="#emprendedores" data-i18n="resources.entrepreneursTitle">Para Emprendedores</a>
+      </nav>
     </div>
   </section>
 
-  <section class="section-alt">
+  <!-- ============ Para Estudiantes ============ -->
+  <section id="estudiantes" class="section-alt audience-section">
     <div class="container">
-      <div id="resources-list" class="card-grid cols-2"></div>
-    </div>
-  </section>
+      <header class="section-header">
+        <h2 data-i18n="resources.studentsTitle">Para Estudiantes</h2>
+        <p data-i18n="resources.studentsIntro">Herramientas para manejar tu dinero, crear tu hoja de vida y descubrir qué te gustaría estudiar o en qué te gustaría trabajar.</p>
+      </header>
 
-  <section>
-    <div class="container">
-      <article class="card">
+      <div id="resources-students" class="card-grid cols-2"></div>
+
+      <article class="card" style="margin-top: var(--space-5);">
         <div class="card-body">
-          <h2 data-i18n="resources.interestsTitle">Explora tus Intereses Profesionales</h2>
+          <h3 data-i18n="resources.interestsTitle">Explora tus Intereses Profesionales</h3>
           <p data-i18n="resources.interestsIntro">¿No sabes qué estudiar o qué tipo de trabajo podría interesarte? Estos tests pueden ayudarte a descubrir tus intereses y explorar diferentes opciones profesionales.</p>
           <div class="interest-tests">
             <div class="interest-test">
-              <h3 data-i18n="resources.riasecTitle">Test RIASEC – My Path</h3>
+              <h4 data-i18n="resources.riasecTitle">Test RIASEC – My Path</h4>
               <p data-i18n="resources.riasecText">Descubre qué áreas de trabajo se relacionan más con tus intereses y preferencias. Explora posibles profesiones según tu perfil.</p>
               <a class="btn btn-secondary" href="https://my-path.net/es/test/career/" target="_blank" rel="noopener noreferrer" data-i18n="resources.testButtonLabel">Hacer el test</a>
               <p class="text-muted" style="font-size: 0.8rem;" data-i18n="resources.riasecLabel">Gratis · 10–15 min · Español</p>
             </div>
             <div class="interest-test">
-              <h3 data-i18n="resources.vocationalTitle">Test de Orientación Vocacional – NoSeQuéEstudiar</h3>
+              <h4 data-i18n="resources.vocationalTitle">Test de Orientación Vocacional – NoSeQuéEstudiar</h4>
               <p data-i18n="resources.vocationalText">Explora tus intereses, motivaciones y características personales para descubrir carreras y áreas de estudio que podrías investigar.</p>
               <a class="btn btn-secondary" href="https://www.nosequeestudiar.net/test-orientacion-vocacional/" target="_blank" rel="noopener noreferrer" data-i18n="resources.testButtonLabel">Hacer el test</a>
               <p class="text-muted" style="font-size: 0.8rem;" data-i18n="resources.vocationalLabel">Gratis · Español</p>
@@ -77,42 +83,44 @@
     </div>
   </section>
 
-  <section class="section-alt">
+  <!-- ============ Para Emprendedores ============ -->
+  <section id="emprendedores" class="audience-section">
     <div class="container">
-      <article class="card">
-        <div class="card-body">
-          <span class="badge" data-i18n="resources.budgetToolStatus">Disponible</span>
-          <h2 data-i18n="resources.budgetToolTitle">Herramienta de Presupuesto</h2>
-          <p data-i18n="resources.budgetToolText">Una plantilla de Google Sheets para que emprendedores y dueños de negocios puedan crear y llevar su propio presupuesto mensual. Al hacer clic se creará tu propia copia privada para editar.</p>
-          <a class="btn btn-primary" href="https://docs.google.com/spreadsheets/d/1Z_cgP0AV9RZ7U2tH2pLPlh8rcV9mJ88VaAKN8zMnXI0/copy" target="_blank" rel="noopener noreferrer" data-i18n="resources.budgetToolLinkLabel">Hacer una copia del presupuesto</a>
-        </div>
-      </article>
-    </div>
-  </section>
+      <header class="section-header">
+        <h2 data-i18n="resources.entrepreneursTitle">Para Emprendedores</h2>
+        <p data-i18n="resources.entrepreneursIntro">Herramientas para planear, organizar y hacer crecer tu negocio, y la encuesta para empezar una asesoría conmigo.</p>
+      </header>
 
-  <section>
-    <div class="container">
-      <article class="card">
-        <div class="card-body">
-          <span class="badge badge-accent" style="align-self: flex-start;" data-i18n="resources.canvasToolStatus">Nuevo</span>
-          <h2 data-i18n="resources.canvasToolTitle">Guía del Modelo Canvas</h2>
-          <p data-i18n="resources.canvasToolText">Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y una plantilla gratuita en blanco.</p>
-          <a class="btn btn-primary" style="align-self: flex-start;" href="canvas.html" data-i18n="resources.canvasToolLinkLabel">Ver la guía del Modelo Canvas</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
-  <section class="section-alt">
-    <div class="container">
-      <h2 data-i18n="resources.surveyTitle">Encuesta de Diagnóstico Empresarial</h2>
-      <p data-i18n="resources.surveyText">Una breve encuesta para ayudarme a entender la situación actual de tu negocio antes de una asesoría 1 a 1.</p>
-      <div class="responsive-embed">
-        <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdOHp80spf_WEpuPoVQc8hxnj-Lv-PAzg7qbyykdYQf3lD3xA/viewform?embedded=true" title="Encuesta de Diagnóstico Empresarial" loading="lazy">Cargando…</iframe>
+      <div class="card-grid cols-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge" style="align-self: flex-start;" data-i18n="resources.budgetToolStatus">Disponible</span>
+            <h3 data-i18n="resources.budgetToolTitle">Herramienta de Presupuesto</h3>
+            <p data-i18n="resources.budgetToolText">Una plantilla de Google Sheets para que emprendedores y dueños de negocios puedan crear y llevar su propio presupuesto mensual. Al hacer clic se creará tu propia copia privada para editar.</p>
+            <a class="btn btn-primary" style="align-self: flex-start;" href="https://docs.google.com/spreadsheets/d/1Z_cgP0AV9RZ7U2tH2pLPlh8rcV9mJ88VaAKN8zMnXI0/copy" target="_blank" rel="noopener noreferrer" data-i18n="resources.budgetToolLinkLabel">Hacer una copia del presupuesto</a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge badge-accent" style="align-self: flex-start;" data-i18n="resources.canvasToolStatus">Nuevo</span>
+            <h3 data-i18n="resources.canvasToolTitle">Guía del Modelo Canvas</h3>
+            <p data-i18n="resources.canvasToolText">Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y una plantilla gratuita en blanco.</p>
+            <a class="btn btn-primary" style="align-self: flex-start;" href="canvas.html" data-i18n="resources.canvasToolLinkLabel">Ver la guía del Modelo Canvas</a>
+          </div>
+        </article>
+        <div id="resources-entrepreneurs" style="display: contents;"></div>
       </div>
-      <p style="margin-top: var(--space-3);">
-        <a href="https://forms.gle/NE4W5KL77BgzoJs17" target="_blank" rel="noopener noreferrer" data-i18n="resources.surveyOpenLabel">Abrir la encuesta en una pestaña nueva</a>
-      </p>
+
+      <div class="audience-survey">
+        <h3 data-i18n="resources.surveyTitle">Encuesta de Diagnóstico Empresarial</h3>
+        <p data-i18n="resources.surveyText">Una breve encuesta para ayudarme a entender la situación actual de tu negocio antes de una asesoría 1 a 1.</p>
+        <div class="responsive-embed">
+          <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdOHp80spf_WEpuPoVQc8hxnj-Lv-PAzg7qbyykdYQf3lD3xA/viewform?embedded=true" title="Encuesta de Diagnóstico Empresarial" loading="lazy">Cargando…</iframe>
+        </div>
+        <p style="margin-top: var(--space-3);">
+          <a href="https://forms.gle/NE4W5KL77BgzoJs17" target="_blank" rel="noopener noreferrer" data-i18n="resources.surveyOpenLabel">Abrir la encuesta en una pestaña nueva</a>
+        </p>
+      </div>
     </div>
   </section>
 </main>
@@ -151,38 +159,45 @@
     return resourcesData;
   }
 
-  async function renderResources(dict) {
-    const lang = window.i18n.getLang();
-    const categories = await loadResources();
-    const list = document.getElementById("resources-list");
-    if (list) {
-      list.innerHTML = categories
-        .map((cat) => {
-          const links = (cat.links || [])
-            .map(
-              (l) => `
-                <li>
-                  <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(localize(l.label, lang))}</a>
-                  <p class="text-muted" style="font-size: 0.85rem; margin: 0;">${escapeHtml(localize(l.note, lang))}</p>
-                </li>
-              `
-            )
-            .join("");
-          return `
-            <article class="card">
-              <div class="card-body">
-                <h2>${escapeHtml(localize(cat.title, lang))}</h2>
-                <p>${escapeHtml(localize(cat.description, lang))}</p>
-                <ul class="resource-links">${links}</ul>
-              </div>
-            </article>
-          `;
-        })
-        .join("");
-    }
+  function renderCard(cat, lang) {
+    const links = (cat.links || [])
+      .map(
+        (l) => `
+          <li>
+            <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(localize(l.label, lang))}</a>
+            <p class="text-muted" style="font-size: 0.85rem; margin: 0;">${escapeHtml(localize(l.note, lang))}</p>
+          </li>
+        `
+      )
+      .join("");
+    return `
+      <article class="card">
+        <div class="card-body">
+          <h3>${escapeHtml(localize(cat.title, lang))}</h3>
+          <p>${escapeHtml(localize(cat.description, lang))}</p>
+          <ul class="resource-links">${links}</ul>
+        </div>
+      </article>
+    `;
   }
 
-  document.addEventListener("i18n:rendered", (e) => renderResources(e.detail.dict));
+  async function renderResources() {
+    const lang = window.i18n.getLang();
+    const categories = await loadResources();
+    const targets = {
+      students: document.getElementById("resources-students"),
+      entrepreneurs: document.getElementById("resources-entrepreneurs"),
+    };
+    Object.entries(targets).forEach(([audience, el]) => {
+      if (!el) return;
+      el.innerHTML = categories
+        .filter((cat) => (cat.audience || "students") === audience)
+        .map((cat) => renderCard(cat, lang))
+        .join("");
+    });
+  }
+
+  document.addEventListener("i18n:rendered", renderResources);
 </script>
 </body>
 </html>

@@ -237,7 +237,11 @@
     "canvasToolTitle": "Guía del Modelo Canvas",
     "canvasToolText": "Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y una plantilla gratuita en blanco.",
     "canvasToolLinkLabel": "Ver la guía del Modelo Canvas",
-    "canvasToolStatus": "Nuevo"
+    "canvasToolStatus": "Nuevo",
+    "studentsTitle": "Para Estudiantes",
+    "studentsIntro": "Herramientas para manejar tu dinero, crear tu hoja de vida y descubrir qué te gustaría estudiar o en qué te gustaría trabajar.",
+    "entrepreneursTitle": "Para Emprendedores",
+    "entrepreneursIntro": "Herramientas para planear, organizar y hacer crecer tu negocio, y la encuesta para empezar una asesoría conmigo."
   },
   "canvas": {
     "back": "← Volver a Recursos",

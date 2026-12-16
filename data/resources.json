@@ -1,6 +1,7 @@
 [
   {
     "id": "financial-literacy",
+    "audience": "students",
     "title": {
       "es": "Educación Financiera",
       "en": "Financial Literacy"
@@ -36,6 +37,7 @@
   },
   {
     "id": "resume-writing",
+    "audience": "students",
     "title": {
       "es": "Cómo Hacer una Hoja de Vida",
       "en": "How to Write a Résumé"
@@ -71,6 +73,7 @@
   },
   {
     "id": "fondo-emprender",
+    "audience": "entrepreneurs",
     "title": {
       "es": "Fondo Emprender",
       "en": "Fondo Emprender"
@@ -95,13 +98,14 @@
   },
   {
     "id": "budgeting-apps",
+    "audience": "students",
     "title": {
       "es": "Apps Gratuitas para Presupuesto Personal",
       "en": "Free Personal Budgeting Apps"
     },
     "description": {
-      "es": "Mientras desarrollo mi propia herramienta de presupuesto (ver abajo), estas aplicaciones gratuitas son buenas opciones para empezar.",
-      "en": "While I build my own budgeting tool (see below), these free apps are solid options to get started."
+      "es": "Aplicaciones gratuitas para llevar el control de tus gastos e ingresos personales desde el celular.",
+      "en": "Free apps for tracking your personal spending and income from your phone."
     },
     "links": [
       {

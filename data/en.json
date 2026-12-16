@@ -318,7 +318,11 @@
     "canvasToolTitle": "Business Model Canvas Guide",
     "canvasToolText": "A digital guide to filling out your business's Business Model Canvas: all 9 blocks, in order, with guiding questions, examples, and a free blank template.",
     "canvasToolLinkLabel": "View the canvas guide",
-    "canvasToolStatus": "New"
+    "canvasToolStatus": "New",
+    "studentsTitle": "For Students",
+    "studentsIntro": "Tools for managing your money, building your résumé, and discovering what you might like to study or work in.",
+    "entrepreneursTitle": "For Entrepreneurs",
+    "entrepreneursIntro": "Tools for planning, organizing, and growing your business, plus the survey to start an advising session with me."
   },
   "canvas": {
     "back": "← Back to Resources",

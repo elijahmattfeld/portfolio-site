@@ -949,3 +949,15 @@ section {
   .section-alt { background: none; }
   .bmc-examples li { border-color: #ccc; }
 }
+
+/* =========================
+   Resources: audience sections
+   ========================= */
+.audience-jump { display: flex; flex-wrap: wrap; gap: var(--space-3); }
+.audience-section { scroll-margin-top: calc(var(--header-height) + 3rem); }
+.audience-section .section-header h2 {
+  border-left: 4px solid var(--color-accent);
+  padding-left: var(--space-3);
+}
+.interest-test h4 { margin-bottom: 0; }
+.audience-survey { margin-top: var(--space-6); }
