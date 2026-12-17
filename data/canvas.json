@@ -138,6 +138,11 @@
   ],
   "links": [
     {
+      "label": { "es": "Canvas en blanco para imprimir (PDF)", "en": "Blank canvas to print (PDF, Spanish)" },
+      "url": "assets/documents/modelo-canvas-para-imprimir.pdf",
+      "note": { "es": "Imprímelo en hoja horizontal y llénalo a mano siguiendo los números del 1 al 9.", "en": "Print it in landscape and fill it in by hand, following the numbers 1 to 9." }
+    },
+    {
       "label": { "es": "Guía del Modelo Canvas con ejemplos (HubSpot)", "en": "Business Model Canvas guide with examples (HubSpot, Spanish)" },
       "url": "https://blog.hubspot.es/sales/modelo-canvas",
       "note": { "es": "Explica cada uno de los 9 bloques con un ejemplo de una empresa real.", "en": "Explains each of the 9 blocks with a real company example." }
