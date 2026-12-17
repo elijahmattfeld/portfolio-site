@@ -68,14 +68,6 @@
       <div id="bmc" class="bmc" aria-live="polite"></div>
     </div>
   </section>
-
-  <section class="no-print">
-    <div class="container">
-      <h2 data-i18n="canvas.linksTitle">Sigue trabajando tu Canvas</h2>
-      <p data-i18n="canvas.linksIntro">Una guía con ejemplos y una plantilla en blanco para hacer tu propio Canvas.</p>
-      <ul id="canvas-links" class="resource-links"></ul>
-    </div>
-  </section>
 </main>
 
 <footer class="site-footer">
@@ -133,14 +125,6 @@
       `)
       .join("");
 
-    document.getElementById("canvas-links").innerHTML = data.links
-      .map((l) => `
-        <li>
-          <a href="${escapeHtml(l.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(localize(l.label, lang))}</a>
-          <p class="text-muted" style="font-size: 0.85rem; margin: 0;">${escapeHtml(localize(l.note, lang))}</p>
-        </li>
-      `)
-      .join("");
   }
 
   document.addEventListener("i18n:rendered", renderCanvas);

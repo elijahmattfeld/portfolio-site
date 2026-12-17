@@ -135,22 +135,5 @@
         { "es": "Combos", "en": "Bundles" }
       ]
     }
-  ],
-  "links": [
-    {
-      "label": { "es": "Canvas en blanco para imprimir (PDF)", "en": "Blank canvas to print (PDF, Spanish)" },
-      "url": "assets/documents/modelo-canvas-para-imprimir.pdf",
-      "note": { "es": "Imprímelo en hoja horizontal y llénalo a mano siguiendo los números del 1 al 9.", "en": "Print it in landscape and fill it in by hand, following the numbers 1 to 9." }
-    },
-    {
-      "label": { "es": "Guía del Modelo Canvas con ejemplos (HubSpot)", "en": "Business Model Canvas guide with examples (HubSpot, Spanish)" },
-      "url": "https://blog.hubspot.es/sales/modelo-canvas",
-      "note": { "es": "Explica cada uno de los 9 bloques con un ejemplo de una empresa real.", "en": "Explains each of the 9 blocks with a real company example." }
-    },
-    {
-      "label": { "es": "Hacer una copia del Canvas en blanco (Google Sheets)", "en": "Make a copy of a blank canvas (Google Sheets, Spanish)" },
-      "url": "https://docs.google.com/spreadsheets/d/1p9b-KjoEkc9n9f-gFRi2oiDi1wUp31fMRyEkDkCBym0/copy",
-      "note": { "es": "Al hacer clic se crea tu propia copia para llenar desde el celular o la computadora. Plantilla gratuita de Jibble.", "en": "Clicking creates your own copy to fill in from a phone or computer. Free template from Jibble." }
-    }
   ]
 }
