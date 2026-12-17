@@ -41,6 +41,8 @@
     "cedRole": "Mi Rol de CED",
     "projects": "Proyectos",
     "resources": "Recursos",
+    "resourcesStudents": "Para Estudiantes",
+    "resourcesEntrepreneurs": "Para Emprendedores",
     "contact": "Contacto",
     "menu": "Menú",
     "langToggle": "EN"
@@ -229,7 +231,6 @@
     "interestsNote": "Importante: Estos tests son una herramienta para explorar tus intereses, no determinan qué carrera debes elegir.",
     "budgetToolTitle": "Herramienta de Presupuesto",
     "budgetToolText": "Una plantilla de Google Sheets para que emprendedores y dueños de negocios puedan crear y llevar su propio presupuesto mensual. Al hacer clic se creará tu propia copia privada para editar.",
-    "budgetToolStatus": "Disponible",
     "budgetToolLinkLabel": "Hacer una copia del presupuesto",
     "surveyTitle": "Encuesta de Diagnóstico Empresarial",
     "surveyText": "Una breve encuesta para ayudarme a entender la situación actual de tu negocio antes de una asesoría 1 a 1.",
@@ -237,11 +238,11 @@
     "canvasToolTitle": "Guía del Modelo Canvas",
     "canvasToolText": "Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y una plantilla gratuita en blanco.",
     "canvasToolLinkLabel": "Ver la guía del Modelo Canvas",
-    "canvasToolStatus": "Nuevo",
     "studentsTitle": "Para Estudiantes",
     "studentsIntro": "Herramientas para manejar tu dinero, crear tu hoja de vida y descubrir qué te gustaría estudiar o en qué te gustaría trabajar.",
     "entrepreneursTitle": "Para Emprendedores",
-    "entrepreneursIntro": "Herramientas para planear, organizar y hacer crecer tu negocio, y la encuesta para empezar una asesoría conmigo."
+    "entrepreneursIntro": "Herramientas para planear, organizar y hacer crecer tu negocio, y la encuesta para empezar una asesoría conmigo.",
+    "choosePrompt": "¿Qué recursos buscas?"
   },
   "canvas": {
     "back": "← Volver a Recursos",

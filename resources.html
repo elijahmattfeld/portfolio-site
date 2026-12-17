@@ -31,7 +31,13 @@
         <li><a href="peace-corps.html" data-i18n="nav.peaceCorps">Qué es el Cuerpo de Paz</a></li>
         <li><a href="ced-role.html" data-i18n="nav.cedRole">Mi Rol de CED</a></li>
         <li><a href="projects.html" data-i18n="nav.projects">Proyectos</a></li>
-        <li><a href="resources.html" data-i18n="nav.resources">Recursos</a></li>
+        <li class="nav-dropdown">
+          <a href="resources.html" data-i18n="nav.resources" aria-haspopup="true">Recursos</a>
+          <ul class="nav-submenu">
+            <li><a href="resources.html#estudiantes" data-i18n="nav.resourcesStudents">Para Estudiantes</a></li>
+            <li><a href="resources.html#emprendedores" data-i18n="nav.resourcesEntrepreneurs">Para Emprendedores</a></li>
+          </ul>
+        </li>
       </ul>
     </div>
   </nav>
@@ -42,10 +48,17 @@
     <div class="container">
       <h1 data-i18n="resources.heading">Recursos</h1>
       <p data-i18n="resources.intro">Esta página reúne herramientas y enlaces gratuitos sobre educación financiera, empleabilidad y emprendimiento, pensados para ser útiles a la comunidad, no solo para hablar de mi trabajo.</p>
-      <nav class="audience-jump" aria-label="Secciones / Sections">
-        <a class="btn btn-secondary" href="#estudiantes" data-i18n="resources.studentsTitle">Para Estudiantes</a>
-        <a class="btn btn-secondary" href="#emprendedores" data-i18n="resources.entrepreneursTitle">Para Emprendedores</a>
-      </nav>
+      <p class="audience-prompt" data-i18n="resources.choosePrompt">¿Qué recursos buscas?</p>
+      <div class="audience-choice">
+        <a class="audience-option" href="#estudiantes" data-audience="estudiantes">
+          <strong data-i18n="resources.studentsTitle">Para Estudiantes</strong>
+          <span data-i18n="resources.studentsIntro">Herramientas para manejar tu dinero, crear tu hoja de vida y descubrir qué te gustaría estudiar o en qué te gustaría trabajar.</span>
+        </a>
+        <a class="audience-option" href="#emprendedores" data-audience="emprendedores">
+          <strong data-i18n="resources.entrepreneursTitle">Para Emprendedores</strong>
+          <span data-i18n="resources.entrepreneursIntro">Herramientas para planear, organizar y hacer crecer tu negocio, y la encuesta para empezar una asesoría conmigo.</span>
+        </a>
+      </div>
     </div>
   </section>
 
@@ -54,7 +67,6 @@
     <div class="container">
       <header class="section-header">
         <h2 data-i18n="resources.studentsTitle">Para Estudiantes</h2>
-        <p data-i18n="resources.studentsIntro">Herramientas para manejar tu dinero, crear tu hoja de vida y descubrir qué te gustaría estudiar o en qué te gustaría trabajar.</p>
       </header>
 
       <div id="resources-students" class="card-grid cols-2"></div>
@@ -84,17 +96,15 @@
   </section>
 
   <!-- ============ Para Emprendedores ============ -->
-  <section id="emprendedores" class="audience-section">
+  <section id="emprendedores" class="section-alt audience-section">
     <div class="container">
       <header class="section-header">
         <h2 data-i18n="resources.entrepreneursTitle">Para Emprendedores</h2>
-        <p data-i18n="resources.entrepreneursIntro">Herramientas para planear, organizar y hacer crecer tu negocio, y la encuesta para empezar una asesoría conmigo.</p>
       </header>
 
       <div class="card-grid cols-3">
         <article class="card">
           <div class="card-body">
-            <span class="badge" style="align-self: flex-start;" data-i18n="resources.budgetToolStatus">Disponible</span>
             <h3 data-i18n="resources.budgetToolTitle">Herramienta de Presupuesto</h3>
             <p data-i18n="resources.budgetToolText">Una plantilla de Google Sheets para que emprendedores y dueños de negocios puedan crear y llevar su propio presupuesto mensual. Al hacer clic se creará tu propia copia privada para editar.</p>
             <a class="btn btn-primary" style="align-self: flex-start;" href="https://docs.google.com/spreadsheets/d/1Z_cgP0AV9RZ7U2tH2pLPlh8rcV9mJ88VaAKN8zMnXI0/copy" target="_blank" rel="noopener noreferrer" data-i18n="resources.budgetToolLinkLabel">Hacer una copia del presupuesto</a>
@@ -102,7 +112,6 @@
         </article>
         <article class="card">
           <div class="card-body">
-            <span class="badge badge-accent" style="align-self: flex-start;" data-i18n="resources.canvasToolStatus">Nuevo</span>
             <h3 data-i18n="resources.canvasToolTitle">Guía del Modelo Canvas</h3>
             <p data-i18n="resources.canvasToolText">Una guía digital para llenar el Modelo Canvas de tu negocio: los 9 bloques, en orden, con preguntas guía, ejemplos y una plantilla gratuita en blanco.</p>
             <a class="btn btn-primary" style="align-self: flex-start;" href="canvas.html" data-i18n="resources.canvasToolLinkLabel">Ver la guía del Modelo Canvas</a>
@@ -198,6 +207,34 @@
   }
 
   document.addEventListener("i18n:rendered", renderResources);
+
+  // Show one audience section at a time, chosen by the cards or the nav dropdown (#estudiantes / #emprendedores).
+  const AUDIENCES = ["estudiantes", "emprendedores"];
+  function showAudience(id) {
+    AUDIENCES.forEach((a) => {
+      document.getElementById(a).hidden = a !== id;
+    });
+    document.querySelectorAll(".audience-option").forEach((opt) => {
+      if (opt.dataset.audience === id) opt.setAttribute("aria-current", "true");
+      else opt.removeAttribute("aria-current");
+    });
+  }
+  function audienceFromHash() {
+    const id = location.hash.slice(1);
+    return AUDIENCES.includes(id) ? id : null;
+  }
+  document.querySelectorAll(".audience-option").forEach((opt) => {
+    opt.addEventListener("click", (e) => {
+      e.preventDefault();
+      history.replaceState(null, "", "#" + opt.dataset.audience);
+      showAudience(opt.dataset.audience);
+    });
+  });
+  window.addEventListener("hashchange", () => {
+    showAudience(audienceFromHash());
+    window.scrollTo(0, 0);
+  });
+  showAudience(audienceFromHash());
 </script>
 </body>
 </html>

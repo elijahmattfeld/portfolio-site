@@ -41,6 +41,8 @@
     "cedRole": "My CED Role",
     "projects": "Projects",
     "resources": "Resources",
+    "resourcesStudents": "For Students",
+    "resourcesEntrepreneurs": "For Entrepreneurs",
     "contact": "Contact",
     "menu": "Menu",
     "langToggle": "ES"
@@ -310,7 +312,6 @@
     "interestsNote": "Important: These tests are a tool for exploring your interests — they don't determine which career you should choose.",
     "budgetToolTitle": "Budgeting Tool",
     "budgetToolText": "A Google Sheets template for entrepreneurs and business owners to create and track their own monthly budget. Clicking it will create your own private copy to edit.",
-    "budgetToolStatus": "Available",
     "budgetToolLinkLabel": "Make a copy of the budget planner",
     "surveyTitle": "Business Advising Diagnosis Survey",
     "surveyText": "A short survey to help me understand your business's current situation before a 1-on-1 advising session.",
@@ -318,11 +319,11 @@
     "canvasToolTitle": "Business Model Canvas Guide",
     "canvasToolText": "A digital guide to filling out your business's Business Model Canvas: all 9 blocks, in order, with guiding questions, examples, and a free blank template.",
     "canvasToolLinkLabel": "View the canvas guide",
-    "canvasToolStatus": "New",
     "studentsTitle": "For Students",
     "studentsIntro": "Tools for managing your money, building your résumé, and discovering what you might like to study or work in.",
     "entrepreneursTitle": "For Entrepreneurs",
-    "entrepreneursIntro": "Tools for planning, organizing, and growing your business, plus the survey to start an advising session with me."
+    "entrepreneursIntro": "Tools for planning, organizing, and growing your business, plus the survey to start an advising session with me.",
+    "choosePrompt": "What resources are you looking for?"
   },
   "canvas": {
     "back": "← Back to Resources",
